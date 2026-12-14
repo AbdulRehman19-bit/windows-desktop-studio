@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+settings.json*
+theme_backup.json
+lockscreen-before.jpg
+dist/
